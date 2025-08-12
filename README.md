@@ -142,6 +142,4 @@ python port_scanner.py 127.0.0.1 1 1000 --timeout 0.5 --threads 200
 - `Invalid port range`: Ports must be 1-65535 and start_port ≤ end_port
 - `Connection refused`: Target is not accepting connections on that port
 
-## License
 
-This script is provided as-is for educational purposes. Use responsibly and in accordance with applicable laws and regulations.
